@@ -353,6 +353,28 @@ For a USD 200K satin ribbon OEM order, the one-time DPP setup cost (resolver, ME
 <p style="margin-top:40px; font-size:13px; color:#666;">
 <em>About Smith Ribbon: Xiamen-based OEM ribbon and decorative trim manufacturer serving 1,000+ global brands across 50+ countries. OEKO-TEX, FSC, BSCI, SEDEX, ISO 9001, SMETA audited. 15,000 m&sup2; mill. 200+ employees. 100,000-meter daily capacity. RPET / polyester / velvet / satin / grosgrain / organza / bamboo / FSC paper. 500-meter MOQ on small-batch programs; 1,000-meter standard OEM MOQ.</em>
 </p>
+<style>
+    .faq-item { background: #fff; border: 1px solid #e0d0c0; border-radius: 6px; padding: 14px 18px; margin: 1em 0; }
+    .faq-item h3 { margin-top: 0; }
+</style>
+<h2 id="faq">Frequently Asked Questions</h2>
+<div class="faq-item">
+<h3>Is the EU Digital Product Passport (DPP) currently mandatory for ribbon and ornamental trim products?</h3>
+<p>As of Q4 2026, the DPP requirement under ESPR (Regulation 2024/1781) is not yet in force for HTS/CN 5806 narrow woven fabrics or 5808 ornamental trimmings. The European Commission has signaled that textile-component DPP delegated acts will apply from 2028-2030, with pilot reporting starting in 2027. However, leading EU retailers and beauty brands are already requesting DPP records from their trim suppliers as a contractual requirement for 2026-2027 programs. Smith Ribbon is running DPP-enabled programs today for brands selling into France, Germany, the Nordics, and the Netherlands.</p>
+</div>
+<div class="faq-item">
+<h3>What data fields does a ribbon DPP record need to contain?</h3>
+<p>A B2B ribbon DPP record typically contains 18-26 data fields across six blocks: (1) Provenance (mill ID, country of origin, yarn source), (2) Composition (fiber content %, additives, colorants), (3) Compliance (OEKO-TEX, FSC, GRS, GOTS, REACH, RSL status), (4) Carbon (yarn-to-gate kgCO2e per meter, CBAM Phase 2 embedded emissions), (5) Social (BSCI/SEDEX/SMETA audit ID, last audit date), and (6) End-of-life (recyclability, RPET content, take-back program). A consumer-facing variant typically shows 6-8 fields with a QR scan.</p>
+</div>
+<div class="faq-item">
+<h3>Can ribbon DPP records use GS1 Digital Link or do they require a separate QR standard?</h3>
+<p>GS1 Digital Link is the de-facto standard for EU DPP and is the recommended format for ribbon OEM. It encodes the GTIN (Global Trade Item Number), batch/lot, serial, and a URI structure that resolves to a JSON-LD or Web card describing the product. The same QR can serve brand-internal traceability, customs documentation, and consumer-facing transparency. For B2B wholesale ribbons that are component-trim (not standalone SKUs), a GS1 Component / Part Identifier (CPID) or GIAI (Global Individual Asset Identifier) is used.</p>
+</div>
+<div class="faq-item">
+<h3>How is DPP data generated on the ribbon production line without slowing throughput?</h3>
+<p>Modern DPP architecture runs as a passive MES (Manufacturing Execution System) hook. Each greige batch receives a roll-level QR at the winding station. Each printed-batch receives a lot-level QR at the printing line. Each bow-assembly batch receives a carton-level QR at the bow-tying station. QRs are printed inline on the carton label or on a tear-off card included in the polybag. Throughput impact is under 0.4 seconds per carton. Smith Ribbon's Xiamen mill runs a 4-station DPP data capture (greige wind, print QA, hot-cut, bow-assembly) integrated to MES + GS1 resolver.</p>
+</div>
+
 
 </article>
 
