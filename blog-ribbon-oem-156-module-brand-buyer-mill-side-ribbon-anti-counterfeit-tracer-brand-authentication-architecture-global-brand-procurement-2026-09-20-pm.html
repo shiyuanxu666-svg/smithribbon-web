@@ -283,6 +283,36 @@ footer { background:var(--dark); color:#fff; padding:24px; text-align:center; fo
 <li>Mill lab forensic CoA per shipment (UV + DNA verification report)</li>
 </ul>
 <p><strong>CTA:</strong> For brand-buyer mill-side anti-counterfeit tracer &amp; brand-authentication architecture rollout, contact our OEM engineering desk. Sample yardage with tracer, NFC+QR integration, blockchain-provenance setup, and module-156 spec template are available on request.</p>
+<style>
+    .faq-item { background: #fff; border: 1px solid #e0d0c0; border-radius: 6px; padding: 14px 18px; margin: 1em 0; }
+    .faq-item h3 { margin-top: 0; }
+</style>
+<h2 id="faq">Frequently Asked Questions</h2>
+<div class="faq-item">
+<h3>What is the most cost-effective anti-counterfeit tracer for ribbon?</h3>
+<p>For most premium brand-buyer programs, the most cost-effective anti-counterfeit tracer is UV-fluorescent marker yarn (375nm or 365nm excitation, visible only under UV blacklight). Cost is $0.02-0.05 per meter (one tracer yarn every 30-50cm of ribbon); detection is instant with a $20 UV flashlight. UV markers work on any substrate (polyester, cotton, silk, nylon) and any color. For higher-security programs, combine UV marker with nano-DNA-marker (synthetic-DNA-tagged tracer yarn, $0.10-0.40 per meter, requires lab kit or smartphone-app for verification). The combination of UV + DNA provides two-factor authentication suitable for luxury-tier programs.</p>
+</div>
+<div class="faq-item">
+<h3>How does blockchain provenance work for ribbon?</h3>
+<p>Blockchain provenance for ribbon records each supply-chain event (yarn-spinning, twisting, weaving, finishing, dyeing, inspection, packing, shipping, receipt) as a hash on a permissioned blockchain (Hyperledger Fabric or Quorum). Each event includes timestamp, GPS-location, operator-ID, batch-number, and a digital-photo. The ribbon itself is identified by a unique batch-number QR/NFC tag that links to the blockchain record. End-consumer scans the QR/NFC tag with their phone to see the full provenance. For premium programs (luxury fashion, beauty, jewelry), blockchain provenance provides trust that the ribbon was made at the brand-specified mill under the brand-specified conditions.</p>
+</div>
+<div class="faq-item">
+<h3>Can counterfeit ribbon be detected without specialized equipment?</h3>
+<p>Yes, for some tracer types. UV-fluorescent tracer yarn can be detected with a $20 UV flashlight (375nm or 365nm). NFC tag can be detected with any NFC-enabled smartphone (no app required, just tap phone to ribbon). QR code printed on ribbon pack can be scanned with any smartphone. Smartphone-based authentication app (custom-developed, $5K-15K build cost) can detect both QR/NFC tag and read embedded DNA-marker via phone-camera. The combination of consumer-friendly detection (UV flashlight, NFC tap, QR scan) with brand-controlled authentication (DNA-marker, blockchain-provenance) is the standard architecture for premium programs.</p>
+</div>
+<div class="faq-item">
+<h3>What is the cost premium for anti-counterfeit ribbon vs standard ribbon?</h3>
+<p>Cost premium for anti-counterfeit tracer depends on tracer type: UV-marker-yarn-only $0.02-0.05 per meter (+5-12% on commodity ribbon). UV + DNA-marker combination $0.10-0.40 per meter (+20-60%). UV + DNA + NFC-tag $0.50-1.50 per meter (+40-180%). Full blockchain-provenance system (no on-yarn tracer, but per-shipment digital-passport with mill-side event-recording) costs $200-500 setup + $50-150 per shipment per SKU for blockchain-write fees. Most premium programs adopt a tiered spec: top-tier SKUs (gift-set ribbon, jewelry-box sash) get full UV+DNA+NFC; mid-tier SKUs (beauty ribbon, hospitality amenity) get UV only; commodity SKUs no tracer.</p>
+</div>
+<div class="faq-item">
+<h3>Does anti-counterfeit tracer affect ribbon hand-feel or appearance?</h3>
+<p>UV-fluorescent marker yarn (one 75D polyester filament dyed with fluorescent pigment, woven every 30-50cm in the warp) does NOT affect hand-feel or appearance under normal lighting - the tracer yarn is invisible to the naked eye. Under UV blacklight (375nm or 365nm), the tracer yarn glows bright blue-green or red depending on pigment. DNA-marker tracer works similarly - invisible under normal light. NFC tag is embedded in the ribbon pack (not in the ribbon itself) and is detected by phone-tap. QR code is printed on the ribbon pack. So none of the standard tracers affect ribbon tactile or visual quality under normal-use lighting.</p>
+</div>
+<div class="faq-item">
+<h3>What happens when a counterfeit ribbon is detected in the market?</h3>
+<p>When counterfeit ribbon is detected in the market (via brand-quality complaint, consumer report, or routine market-surveillance), the standard incident-response protocol is: (1) authenticate the suspect ribbon using UV/DNA verification; (2) retrieve the blockchain-provenance record via batch-number; (3) confirm whether the suspect is genuine (mill produced) or counterfeit (off-mill produced); (4) document the case with photos, GPS-location of purchase, retail-channel; (5) file IP-infringement report with brand legal counsel; (6) coordinate with local IP-enforcement on seizure and customs-record; (7) notify mill-side OEM partner for any supply-chain compromise investigation. The specimen-retention protocol (mill retains 5-meter reference of each shipment for 5 years) provides ground-truth comparison.</p>
+</div>
+
 <div class="cta">
 <a href="https://smithribbon.com/contact.html">Talk to a Smith Ribbon OEM Engineer &rarr;</a>
 </div>
