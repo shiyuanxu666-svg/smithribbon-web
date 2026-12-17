@@ -459,6 +459,36 @@
 
         <h3>Days 61-90 — Production Rollout</h3>
         <p>Roll the model into production for the 90-day SKU forecast layer. Use it to drive PO timing and quantity. Keep the 6-month, 12-month, and 24-month forecasts on the legacy process for now. Add the higher horizons in the next 90 days.</p>
+<style>
+    .faq-item { background: #fff; border: 1px solid #e0d0c0; border-radius: 6px; padding: 14px 18px; margin: 1em 0; }
+    .faq-item h3 { margin-top: 0; }
+</style>
+<h2 id="faq">Frequently Asked Questions</h2>
+<div class="faq-item">
+<h3>Which AI model is best for ribbon demand forecasting?</h3>
+<p>There is no single best model — the right choice depends on data history, SKU count, and channel mix. For brands with 24+ months of SKU-level ribbon sales history and 50+ active SKUs, gradient-boosted tree ensembles (XGBoost, LightGBM) typically outperform deep-learning models because they handle small datasets and irregular cadence better. For brands with 100+ SKUs and multiple years of history across multiple markets, Temporal Fusion Transformers (TFT) or N-BEATS provide stronger long-horizon forecasts. Prophet remains a strong baseline for brands with less than 18 months of data.</p>
+</div>
+<div class="faq-item">
+<h3>How far ahead should ribbon demand forecasts look?</h3>
+<p>A 2026 ribbon planning horizon has four layers: (1) SKU-level point forecast 90 days out for procurement execution; (2) family-level forecast 6 months out for greige goods reservation; (3) program-level forecast 12 months out for dye-lot planning; (4) portfolio-level directional forecast 24 months out for capacity strategy. The 90-day forecast should drive PO timing, the 6-month forecast should drive factory capacity reservation, the 12-month forecast should drive dye-lot decisions, and the 24-month forecast should drive whether you add a second supplier.</p>
+</div>
+<div class="faq-item">
+<h3>How do you cluster SKUs for ribbon forecasting?</h3>
+<p>Cluster ribbon SKUs along four dimensions: (1) substrate (satin, grosgrain, organza, velvet, paper, RPET); (2) finish (printed, woven/jacquard, plain, foil-stamped); (3) lifecycle stage (new launch, growth, mature, decline, seasonal); and (4) demand pattern (steady, holiday-peaked, event-peaked, fad). Models trained per-cluster outperform a single global model by 25-40% on MAPE for ribbon programs with more than 50 SKUs, because each cluster has a different seasonality and trend signature.</p>
+</div>
+<div class="faq-item">
+<h3>How do you forecast ribbon demand for new SKUs with no history?</h3>
+<p>New ribbon SKUs need a different approach. Use the hierarchical forecast method: pull the parent product's forecast (e.g., gift box, fragrance SKU, holiday capsule) and apply a ribbon attach rate based on either historical analogs from similar SKUs or a deliberate cannibalization assumption. For genuinely novel SKUs (no analog), combine a structured expert judgment (Delphi) with a small-volume pilot run to generate the first 60 days of demand signal before scaling forecast confidence.</p>
+</div>
+<div class="faq-item">
+<h3>What is the typical MAPE for AI-driven ribbon forecasting?</h3>
+<p>A well-tuned 2026 ribbon forecasting system achieves 20-30% MAPE at the 90-day horizon for steady SKUs and 35-50% MAPE for holiday-peaked SKUs at the same horizon. For new SKUs, expect 50-80% MAPE in the first 90 days and convergence to steady-state MAPE within 6 months. Forecast bias (over- vs under- forecasting) is more important than MAPE — a 25% MAPE with consistent 5% under-forecast will silently drain inventory, while a 30% MAPE with zero bias will be operationally manageable.</p>
+</div>
+<div class="faq-item">
+<h3>How does multi-supplier allocation work for ribbon programs?</h3>
+<p>Multi-supplier allocation in a ribbon program uses a primary-secondary-reserve structure: 60-70% of volume to a primary OEM (deepest capacity, lowest unit cost, full IP ownership), 20-30% to a secondary OEM (validated equivalent, used for risk balancing and peak-season overflow), and 5-10% to a reserve supplier (lower-volume, used for emergency replenishment and benchmark). The AI rebalances quarterly based on supplier on-time delivery, AQL pass rate, and capacity utilization.</p>
+</div>
+
 
         <div class="cta">
             <p><strong>Building AI demand forecasting for your ribbon program?</strong><br>
