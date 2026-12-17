@@ -403,6 +403,36 @@ forty SKUs and a peak season.</p>
 <p>With three controls working together, because any one of them alone fails eventually. First, withdraw the document: move it out of the working folder into an archive with an unmistakable location, so that it is findable for audit but not reachable by someone doing normal work. Second, stamp the superseded version on every page with the revision it was replaced by and the ECN that did it, so that anyone holding a printout can see immediately that it is dead. Third, and most importantly, make the mill hold only the live revision at the point of use - if the work instruction on the shop floor references the current revision and nothing else, the obsolete version cannot be picked up even by accident. This last step is where most programmes leak, and it is the reason an audit question like 'prove the goods in this carton were built to an approved specification' can be hard to answer.</p>
 <h3>How does change control interact with the cost of a reorder?</h3>
 <p>It determines whether there is a reorder at all. A reorder quoted from the specification assumes the specification is the one that produced the last delivery. When the live revision has drifted from the build revision, the reorder is a new product priced as an old one, and the mill either absorbs the cost, absorbs the difference by changing the construction, or quotes you a price increase on the first order of a programme you believed was running. On a single SKU this is an annoyance. Across a programme with an annual spend commitment, it is a reconciliation exercise that nobody wants to run in the week the order is due.</p>
+<style>
+    .faq-item { background: #fff; border: 1px solid #e0d0c0; border-radius: 6px; padding: 14px 18px; margin: 1em 0; }
+    .faq-item h3 { margin-top: 0; }
+</style>
+<h2 id="faq">Frequently Asked Questions</h2>
+<div class="faq-item">
+<h3>What is the difference between a spec master document and a technical pack?</h3>
+<p>A technical pack describes how to make one thing. A spec master is the single controlled record that says which version of that description is currently authoritative, who approved it, when it took effect, and which older versions are withdrawn. Ribbon programmes often have a spec master in name only - a folder of PDFs named by colour or by season, where the newest file is not necessarily the approved one. The technical pack is the content; the spec master is the control. A programme can have excellent technical packs and still fail to reproduce a reorder, because nothing records which revision is live.</p>
+</div>
+<div class="faq-item">
+<h3>How much does engineering change control actually cost on a small ribbon programme?</h3>
+<p>Less than one rejected bulk order, and usually less than one week of delay. The common failure is not that changes happen - changes always happen. The failure is that a change is communicated once, in an email, to one person, and everyone else finds out when the goods arrive. A lightweight register - a spreadsheet with an ECN number, an effective date, an approval signature and a list of affected SKUs - costs an hour a month to maintain and removes the single largest source of disagreement between buyer and mill. The programmes that need formal ECN boards with multi-function sign-off are the ones running dozens of SKUs across multiple mills; a programme with four SKUs from one mill can run the same logic much more lightly.</p>
+</div>
+<div class="faq-item">
+<h3>How do you handle a change that affects forty SKUs at once?</h3>
+<p>You split the change into a decision and a propagation task, because they have different owners and different lead times. The decision is whether the change is worth making at all; the propagation task is working out which SKUs it touches, in which colours, in which widths, and what the revised cost, lead time and approval dates are for each. The common mistake is propagating one SKU at a time and letting the programme run with a mix of old and new specifications for three months. The second common mistake is treating all forty SKUs as equally affected, when in practice the change usually only bites where the changed attribute is visible - a dye change matters on the printed ribbon and matters much less on a self-colour grosgrain in a hidden part of the pack.</p>
+</div>
+<div class="faq-item">
+<h3>What should an ECN actually contain so it is useful six months later?</h3>
+<p>Six things, and no more. A unique identifier, so the change can be referenced without describing it in prose. The date the change was raised, and the date it takes effect - these are different and confusing them is how goods get produced to the wrong revision. The specific attribute that changed, stated in measurable terms rather than adjectives. The business reason, because a change with no recorded reason tends to be re-proposed later by someone who does not know it was already tried. The cost and lead-time impact. And the approvals, with names and dates. Anything else can live in an attachment. An ECN that reads like a memo will be read like a memo.</p>
+</div>
+<div class="faq-item">
+<h3>How do you stop an obsolete specification from being used by mistake?</h3>
+<p>With three controls working together, because any one of them alone fails eventually. First, withdraw the document: move it out of the working folder into an archive with an unmistakable location, so that it is findable for audit but not reachable by someone doing normal work. Second, stamp the superseded version on every page with the revision it was replaced by and the ECN that did it, so that anyone holding a printout can see immediately that it is dead. Third, and most importantly, make the mill hold only the live revision at the point of use - if the work instruction on the shop floor references the current revision and nothing else, the obsolete version cannot be picked up even by accident. This last step is where most programmes leak, and it is the reason an audit question like 'prove the goods in this carton were built to an approved specification' can be hard to answer.</p>
+</div>
+<div class="faq-item">
+<h3>How does change control interact with the cost of a reorder?</h3>
+<p>It determines whether there is a reorder at all. A reorder quoted from the specification assumes the specification is the one that produced the last delivery. When the live revision has drifted from the build revision, the reorder is a new product priced as an old one, and the mill either absorbs the cost, absorbs the difference by changing the construction, or quotes you a price increase on the first order of a programme you believed was running. On a single SKU this is an annoyance. Across a programme with an annual spend commitment, it is a reconciliation exercise that nobody wants to run in the week the order is due.</p>
+</div>
+
 
 <div class="cta">
   <h3 style="color:#fff;border:none;margin-top:0;">Let us show you which revision we are actually building to</h3>
