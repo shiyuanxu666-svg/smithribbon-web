@@ -283,5 +283,31 @@ a{color: #d22;}
 </div>
 <hr>
 <p style="font-size:0.85em;color:#666;">Smith Ribbon OEM (since 2004) &middot; Xiamen Smith Ribbon &amp; Bow Co., Ltd. &middot; +86 13779951780 &middot; xmmsd@126.com</p>
+<style>
+    .faq-item { background: #fff; border: 1px solid #e0d0c0; border-radius: 6px; padding: 14px 18px; margin: 1em 0; }
+    .faq-item h3 { margin-top: 0; }
+</style>
+<h2 id="faq">Frequently Asked Questions</h2>
+<div class="faq-item">
+<h3>Is mill-side 248-module AI-vision pre-shipment-inspection architecture mandatory for ribbon OEM programs in 2026?</h3>
+<p>It is not regulatory-mandatory, but Tier-1 retailers, beauty, and confectionery brands in the EU, UK, and US are inserting contractual AI-vision and AQL clauses into 2026-2027 multi-year framework agreements. ISO 2859-1 / ANSI ASQ Z1.4 / MIL-STD-105E AQL standards are the de-facto reference frameworks. Smith Ribbon operates 248-module 4-tier AI-vision pipeline on every pre-shipment line and can wire a brand-buyer dashboard within 14 days.</p>
+</div>
+<div class="faq-item">
+<h3>What is the difference between flat 1-AI-camera and 248-module 4-tier AI-vision pipeline?</h3>
+<p>A flat 1-AI-camera treats every defect as fungible; a Tier-4-Action signal can drift from a Tier-1-Image-Acquisition frame. The 248-module 4-tier pipeline enforces hierarchical data flow: Tier-1-Image-Acquisition (camera + lighting + trigger), Tier-2-Inference (YOLOv8 / EfficientDet), Tier-3-Defect-Classification (ResNet-50 / ConvNeXt), Tier-4-Action (AQL + dashboard). This eliminates cross-tier drift and protects multi-year framework inspection fidelity for Tier-1 retailers.</p>
+</div>
+<div class="faq-item">
+<h3>How does 248-module architecture handle the multi-market AQL 2859-1 / ASQ Z1.4 / MIL-STD-105E convergence?</h3>
+<p>The 248-module 6-stage pre-shipment-inspection traceability workflow is designed for AQL 2859-1 / ASQ Z1.4 / MIL-STD-105E convergence. A brand buyer running a multi-year AQL + ISO 2859-1 program can wire all four tiers under a single inspection ledger. The pipeline allocates the right tier to each program based on the brand buyer's defect-class.</p>
+</div>
+<div class="faq-item">
+<h3>Can a small brand get a 248-module AI-vision premium program?</h3>
+<p>Yes &mdash; Smith Ribbon offers a 90-day quick-start track for emerging-direct-to-consumer brands. MOQ is 1,000 meters and the dashboard is per-program, not per-EDI-installation.</p>
+</div>
+<div class="faq-item">
+<h3>How does 248-module architecture protect brand-cloud latency against unforeseen events?</h3>
+<p>The 248-module 5-pillar governance layer includes a disaster-recovery pillar: every brand-cloud signal is replicated to a secondary brand-cloud endpoint, and a pre-arranged HTTPS-OAuth-2.0 fallback is reserved for scenarios where the primary endpoint is unavailable. With 248-module 4-tier AI-vision pipeline, brand-cloud latency remains below 60 seconds during multi-year framework program faults.</p>
+</div>
+
 </body>
 </html>
