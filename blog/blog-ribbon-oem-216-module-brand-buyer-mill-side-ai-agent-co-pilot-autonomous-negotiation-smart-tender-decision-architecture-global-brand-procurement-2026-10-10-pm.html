@@ -265,5 +265,39 @@
 
 <p style="margin-top:2em;"><a href="https://smithribbon.com/contact.html">Contact Smith Ribbon Engineering Team</a> for a tailored AI-Agent Co-Pilot procurement-transformation briefing and 90-day implementation roadmap.</p>
 </div>
+<style>
+    .faq-item { background: #fff; border: 1px solid #e0d0c0; border-radius: 6px; padding: 14px 18px; margin: 1em 0; }
+    .faq-item h3 { margin-top: 0; }
+</style>
+<h2 id="faq">Frequently Asked Questions</h2>
+<div class="faq-item">
+<h3>What is an AI-Agent Co-Pilot for B2B ribbon OEM procurement?</h3>
+<p>An AI-Agent Co-Pilot for B2B ribbon OEM procurement is an always-on agent-stack that autonomously parses RFQs, drafts quotations, runs cost-of-ownership decoders, screens contract clauses, monitors negotiation drift, and recommends award-decisions to procurement-engineers. Smith Ribbon 216-module architecture compresses RFQ-to-award cycle from 14-28 days to 0.5-2 days, lifts cost-savings-floor from 4-9% to 9-18%, and protects brand-buyer against 92-98% of negotiation-drift and human-bias error modes across the FY2026-FY2028 horizon.</p>
+</div>
+<div class="faq-item">
+<h3>How does the 7-layer agent-stack work?</h3>
+<p>The 7-layer agent-stack sequences (1) RFQ-Ingestion-Layer that parses PDF/Email/Excel/EDI-spec inbound, (2) Spec-Understanding-Layer with LLM+Twin-RAG-mode, (3) Cost-Model-Layer with TCO-decoder (5-layer cost-stack), (4) Quotation-Generation-Layer with multi-currency / Incoterm / landed-cost, (5) Negotiation-Strategy-Layer with BATNA/anclage/zone-of-possible-agreement, (6) Contract-Clause-Co-Drafter with clause-library auto-fill, and (7) Award-Decision-Layer with multi-criteria-scoring + explainability-trace. The stack is orchestrated by LangGraph / AutoGen / CrewAI-orchestration-grader.</p>
+</div>
+<div class="faq-item">
+<h3>What is the 5-pillar guardrail?</h3>
+<p>The 5-pillar guardrail protects brand-buyer against AI-hallucination / autonomous-overreach / IP-leak / unfair-trade-practice / labor-rights-violation. Pillar-1 human-in-loop on every commit; Pillar-2 explainability-trace per recommendation; Pillar-3 model-versioning + audit-log; Pillar-4 jurisdiction-law-stack (EU-AI-Act / US-EO-14110 / China-GenAI-Rules / Singapore-MGF / California-BOT-Disclosure); Pillar-5 sandbox/blast-radius containment per agent-tool-call.</p>
+</div>
+<div class="faq-item">
+<h3>How does the LLM-quotation parser handle 12+ input formats?</h3>
+<p>The LLM-quotation parser accepts inbound RFQ in 12+ input-formats: PDF / XLSX / DOCX / Gmail-thread / Outlook-thread / EDI-X12-832 / SAP-IDoc / Oracle-Fusion-PO / Coupa-PO / Ariba-Discovery / CSV / Slack-message. An OCR + Document-AI + RAG pipeline normalizes the inbound into a JSON-spec with 24-32 fields (SKU / qty / width / color / finish / packing / MOQ / Incoterm / delivery-port / payment-term / AQL / custom-logo / per-SKU-yields / sustainability / etc.). The parser lifts inbound-to-spec throughput from 30-90 minutes per RFQ to 22-38 seconds.</p>
+</div>
+<div class="faq-item">
+<h3>What is the cost-of-ownership decoder?</h3>
+<p>The cost-of-ownership decoder is the 5-layer cost-stack that breaks ribbon TCO into Layer-1 raw-fiber (40-55%), Layer-2 processing (12-22%), Layer-3 finishing (6-12%), Layer-4 packaging-and-warehouse (3-8%), and Layer-5 trade-compliance (4-12% of TCO). Layer-6 hidden-cost (FX / payment-discount / late-shipment / over-stock / carbon-cost / wage-gap-cost) is concatenated. The decoder surfaces 4-18% of hidden-cost that the brand-buyer typically misses in vanilla RFQ comparison.</p>
+</div>
+<div class="faq-item">
+<h3>What is the contract-clause co-drafter?</h3>
+<p>The contract-clause co-drafter uses a 25-clause library (price-terms / FX-cap / MOQ-flex / IP-rights / confidentiality / force-majeure / arbitration / warranty / termination / payment-milestone / delivery-SLA / recall-rights / VCoC-ethics-window / audit-rights / etc.) with conditional-if-then-else auto-fill. It drafts 90-95% of the contract, leaving the procurement-engineer to red-line 5-10% of the clauses. It compresses contract-drafting-cycle from 14-28 days to 1-3 days and lifts negotiation-floor by 8-15%.</p>
+</div>
+<div class="faq-item">
+<h3>How does the explainability layer satisfy EU-AI-Act high-risk-system requirements?</h3>
+<p>The explainability layer preserves a step-by-step rationale trace per recommendation: which inputs, which weight, which model-version, which guardrail-rule, which override-history. It exposes this trace as a JSON / PDF / web-renderable report to procurement-engineer on demand, satisfying EU-AI-Act Article-13 transparency, Article-14 human-oversight, Article-12 logging, and Article-9 risk-management requirements.</p>
+</div>
+
 </body>
 </html>
